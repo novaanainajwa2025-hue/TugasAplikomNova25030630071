@@ -14,4 +14,4 @@ Repositori ini memuat kumpulan hasil pengerjaan tugas komputasi pada folder `Tug
 - [Tugas 5](Tugas%205/TugasAplikom5Nova25003630071%20(3).pdf)
 - [Tugas 6](Tugas%206/TugasAplikom6Nova25003630071%20(4).pdf)
 - [Tugas 7](Tugas%207/TugasAplikom7Nova25003630071%20(5).pdf)
-- [Tugas 8](TugasAplikom8Nova25003630071%20(6).pdf)
+- [Tugas 8](Tugas%208/TugasAplikom8Nova25003630071%20(6).pdf)
